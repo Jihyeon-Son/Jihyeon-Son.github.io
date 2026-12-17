@@ -1,100 +1,16 @@
 {
-  "created_utc": "2026-12-17T00:52:45.293378+00:00",
-  "forecast_base_time_utc": "2026-12-16T23:00:00+00:00",
-  "input_start_utc": "2026-12-14T00:00:00+00:00",
-  "input_end_utc": "2026-12-16T23:00:00+00:00",
-  "target_start_utc": "2026-12-17T00:00:00+00:00",
-  "target_end_utc": "2026-12-19T23:00:00+00:00",
+  "created_utc": "2026-12-17T07:06:16.312085+00:00",
+  "forecast_base_time_utc": "2026-12-17T06:00:00+00:00",
+  "input_start_utc": "2026-12-14T07:00:00+00:00",
+  "input_end_utc": "2026-12-17T06:00:00+00:00",
+  "target_start_utc": "2026-12-17T07:00:00+00:00",
+  "target_end_utc": "2026-12-20T06:00:00+00:00",
   "status": "Forecast is current.",
   "model_note": "Input uses 72 hourly values. Electron flux input is log10(flux)/7. Kp input is a rolling 24-hour sum. Output is restored by 10**(prediction*7). Solar-wind history is retained locally from NOAA RTSW one-day files.",
   "history": [
     {
-      "time": "2026-12-14T00:00:00+00:00",
-      "electron_flux": 323.12640380859375,
-      "B": 10.5565,
-      "Bz": -0.0616666666666666,
-      "T": 45750.566666666666,
-      "N": 1.9076666666666664,
-      "V": 363.135,
-      "Kp": 2.67,
-      "Kp24": 16.68,
-      "Dst": 33.0
-    },
-    {
-      "time": "2026-12-14T01:00:00+00:00",
-      "electron_flux": 247.71509424845377,
-      "B": 10.202166666666669,
-      "Bz": 2.2678333333333334,
-      "T": 173539.1,
-      "N": 3.083833333333333,
-      "V": 398.2183333333333,
-      "Kp": 2.67,
-      "Kp24": 19.020000000000003,
-      "Dst": 26.0
-    },
-    {
-      "time": "2026-12-14T02:00:00+00:00",
-      "electron_flux": 237.27897516886392,
-      "B": 9.201833333333331,
-      "Bz": -2.5813333333333333,
-      "T": 227067.1833333333,
-      "N": 3.643833333333333,
-      "V": 393.045,
-      "Kp": 2.67,
-      "Kp24": 21.36,
-      "Dst": 16.0
-    },
-    {
-      "time": "2026-12-14T03:00:00+00:00",
-      "electron_flux": 241.48390197753906,
-      "B": 7.661333333333333,
-      "Bz": -0.1291666666666667,
-      "T": 267604.43333333335,
-      "N": 3.9665,
-      "V": 393.8716666666666,
-      "Kp": 2.67,
-      "Kp24": 23.700000000000003,
-      "Dst": 12.0
-    },
-    {
-      "time": "2026-12-14T04:00:00+00:00",
-      "electron_flux": 196.78093814849854,
-      "B": 6.301333333333333,
-      "Bz": 2.0053333333333336,
-      "T": 272387.1,
-      "N": 4.380833333333333,
-      "V": 389.8566666666667,
-      "Kp": 2.5566666666666666,
-      "Kp24": 26.036666666666665,
-      "Dst": 5.0
-    },
-    {
-      "time": "2026-12-14T05:00:00+00:00",
-      "electron_flux": 178.73263295491537,
-      "B": 6.241,
-      "Bz": -2.036166666666667,
-      "T": 271077.3,
-      "N": 4.321666666666667,
-      "V": 395.54,
-      "Kp": 2.4433333333333334,
-      "Kp24": 28.37,
-      "Dst": 6.0
-    },
-    {
-      "time": "2026-12-14T06:00:00+00:00",
-      "electron_flux": 210.0198548634847,
-      "B": 7.763166666666667,
-      "Bz": 2.2416666666666667,
-      "T": 263794.0833333333,
-      "N": 4.050333333333334,
-      "V": 406.33,
-      "Kp": 2.33,
-      "Kp24": 30.7,
-      "Dst": 11.0
-    },
-    {
       "time": "2026-12-14T07:00:00+00:00",
-      "electron_flux": 209.68405882517496,
+      "electron_flux": 196.9065013885498,
       "B": 7.2655,
       "Bz": -3.1103333333333336,
       "T": 302748.68333333335,
@@ -601,7 +517,7 @@
       "electron_flux": 188.63821029663086,
       "B": 5.962000000000001,
       "Bz": -2.0388333333333333,
-      "T": 110193.18333333333,
+      "T": 110193.18333333332,
       "N": 1.405,
       "V": 413.2866666666667,
       "Kp": 1.89,
@@ -638,7 +554,7 @@
       "B": 6.056,
       "Bz": -1.3866666666666667,
       "T": 97037.28333333334,
-      "N": 1.3215000000000001,
+      "N": 1.3215,
       "V": 406.68666666666667,
       "Kp": 2.22,
       "Kp24": 61.87,
@@ -648,9 +564,9 @@
       "time": "2026-12-16T05:00:00+00:00",
       "electron_flux": 185.80658276875815,
       "B": 6.0545,
-      "Bz": -1.7836666666666665,
+      "Bz": -1.7836666666666663,
       "T": 94490.35,
-      "N": 1.4104999999999999,
+      "N": 1.4105,
       "V": 405.32666666666665,
       "Kp": 2.11,
       "Kp24": 60.65,
@@ -671,11 +587,11 @@
     {
       "time": "2026-12-16T07:00:00+00:00",
       "electron_flux": 198.61200586954752,
-      "B": 5.997,
-      "Bz": -1.3811666666666667,
-      "T": 97687.0,
-      "N": 1.6431666666666667,
-      "V": 410.73833333333334,
+      "B": 5.9898181818181815,
+      "Bz": -1.4523636363636363,
+      "T": 97246.94545454545,
+      "N": 1.6450909090909092,
+      "V": 411.4981818181818,
       "Kp": 2.11,
       "Kp24": 57.986666666666665,
       "Dst": 0.0
@@ -871,660 +787,744 @@
       "Kp": 1.67,
       "Kp24": 45.0,
       "Dst": 6.0
+    },
+    {
+      "time": "2026-12-17T00:00:00+00:00",
+      "electron_flux": 180.28097025553384,
+      "B": 5.995,
+      "Bz": -1.2571666666666665,
+      "T": 82888.71186440678,
+      "N": 1.797457627118644,
+      "V": 387.771186440678,
+      "Kp": 1.67,
+      "Kp24": 45.0,
+      "Dst": 8.0
+    },
+    {
+      "time": "2026-12-17T01:00:00+00:00",
+      "electron_flux": 160.25945854187012,
+      "B": 6.403833333333334,
+      "Bz": 0.7638333333333333,
+      "T": 69875.61666666667,
+      "N": 1.6848333333333334,
+      "V": 384.4533333333333,
+      "Kp": 1.5566666666666666,
+      "Kp24": 44.66666666666667,
+      "Dst": 3.0
+    },
+    {
+      "time": "2026-12-17T02:00:00+00:00",
+      "electron_flux": 205.7349796295166,
+      "B": 6.246166666666666,
+      "Bz": -0.049833333333333334,
+      "T": 70861.16666666667,
+      "N": 1.5313333333333332,
+      "V": 370.28,
+      "Kp": 1.4433333333333334,
+      "Kp24": 44.00000000000001,
+      "Dst": 1.0
+    },
+    {
+      "time": "2026-12-17T03:00:00+00:00",
+      "electron_flux": 184.78174591064453,
+      "B": 6.302833333333334,
+      "Bz": 1.4218333333333333,
+      "T": 67932.38333333333,
+      "N": 1.7618333333333331,
+      "V": 384.1116666666667,
+      "Kp": 1.33,
+      "Kp24": 43.0,
+      "Dst": 1.0
+    },
+    {
+      "time": "2026-12-17T04:00:00+00:00",
+      "electron_flux": 144.80795288085938,
+      "B": 5.580166666666667,
+      "Bz": -1.8418333333333334,
+      "T": 87151.91666666667,
+      "N": 1.6265,
+      "V": 365.725,
+      "Kp": 1.33,
+      "Kp24": 42.11,
+      "Dst": -1.0
+    },
+    {
+      "time": "2026-12-17T05:00:00+00:00",
+      "electron_flux": 201.6729482014974,
+      "B": 5.230166666666666,
+      "Bz": -0.5536666666666666,
+      "T": 94277.55,
+      "N": 1.867,
+      "V": 366.0833333333333,
+      "Kp": 1.33,
+      "Kp24": 41.33,
+      "Dst": -1.0
+    },
+    {
+      "time": "2026-12-17T06:00:00+00:00",
+      "electron_flux": 223.96472803751627,
+      "B": 5.574,
+      "Bz": 2.909666666666667,
+      "T": 94217.55,
+      "N": 1.8621666666666667,
+      "V": 364.79,
+      "Kp": 1.33,
+      "Kp24": 40.660000000000004,
+      "Dst": -15.0
     }
   ],
   "forecast": [
     {
-      "time": "2026-12-17T00:00:00+00:00",
-      "electron_flux_pred_norm": 0.3316843509674072,
-      "electron_flux_pred": 209.79273986816406
-    },
-    {
-      "time": "2026-12-17T01:00:00+00:00",
-      "electron_flux_pred_norm": 0.325115829706192,
-      "electron_flux_pred": 188.7168731689453
-    },
-    {
-      "time": "2026-12-17T02:00:00+00:00",
-      "electron_flux_pred_norm": 0.32280421257019043,
-      "electron_flux_pred": 181.81491088867188
-    },
-    {
-      "time": "2026-12-17T03:00:00+00:00",
-      "electron_flux_pred_norm": 0.32375144958496094,
-      "electron_flux_pred": 184.61209106445312
-    },
-    {
-      "time": "2026-12-17T04:00:00+00:00",
-      "electron_flux_pred_norm": 0.3270527720451355,
-      "electron_flux_pred": 194.70152282714844
-    },
-    {
-      "time": "2026-12-17T05:00:00+00:00",
-      "electron_flux_pred_norm": 0.3324175179004669,
-      "electron_flux_pred": 212.28663635253906
-    },
-    {
-      "time": "2026-12-17T06:00:00+00:00",
-      "electron_flux_pred_norm": 0.33877286314964294,
-      "electron_flux_pred": 235.18527221679688
-    },
-    {
       "time": "2026-12-17T07:00:00+00:00",
-      "electron_flux_pred_norm": 0.35103273391723633,
-      "electron_flux_pred": 286.5689392089844
+      "electron_flux_pred_norm": 0.3356923460960388,
+      "electron_flux_pred": 223.79293823242188
     },
     {
       "time": "2026-12-17T08:00:00+00:00",
-      "electron_flux_pred_norm": 0.35723698139190674,
-      "electron_flux_pred": 316.7079772949219
+      "electron_flux_pred_norm": 0.3387558162212372,
+      "electron_flux_pred": 235.12060546875
     },
     {
       "time": "2026-12-17T09:00:00+00:00",
-      "electron_flux_pred_norm": 0.3613528609275818,
-      "electron_flux_pred": 338.4308776855469
+      "electron_flux_pred_norm": 0.3486429452896118,
+      "electron_flux_pred": 275.7406005859375
     },
     {
       "time": "2026-12-17T10:00:00+00:00",
-      "electron_flux_pred_norm": 0.3779761493206024,
-      "electron_flux_pred": 442.4182434082031
+      "electron_flux_pred_norm": 0.35654449462890625,
+      "electron_flux_pred": 313.19256591796875
     },
     {
       "time": "2026-12-17T11:00:00+00:00",
-      "electron_flux_pred_norm": 0.37652096152305603,
-      "electron_flux_pred": 432.1622314453125
+      "electron_flux_pred_norm": 0.3674529492855072,
+      "electron_flux_pred": 373.39691162109375
     },
     {
       "time": "2026-12-17T12:00:00+00:00",
-      "electron_flux_pred_norm": 0.3791627585887909,
-      "electron_flux_pred": 450.9613037109375
+      "electron_flux_pred_norm": 0.3718080222606659,
+      "electron_flux_pred": 400.5494384765625
     },
     {
       "time": "2026-12-17T13:00:00+00:00",
-      "electron_flux_pred_norm": 0.3953460454940796,
-      "electron_flux_pred": 585.35888671875
+      "electron_flux_pred_norm": 0.3795681297779083,
+      "electron_flux_pred": 453.9175109863281
     },
     {
       "time": "2026-12-17T14:00:00+00:00",
-      "electron_flux_pred_norm": 0.39957424998283386,
-      "electron_flux_pred": 626.642333984375
+      "electron_flux_pred_norm": 0.3823842704296112,
+      "electron_flux_pred": 474.99591064453125
     },
     {
       "time": "2026-12-17T15:00:00+00:00",
-      "electron_flux_pred_norm": 0.4062415361404419,
-      "electron_flux_pred": 697.735595703125
+      "electron_flux_pred_norm": 0.38019514083862305,
+      "electron_flux_pred": 458.52813720703125
     },
     {
       "time": "2026-12-17T16:00:00+00:00",
-      "electron_flux_pred_norm": 0.4001602530479431,
-      "electron_flux_pred": 632.589111328125
+      "electron_flux_pred_norm": 0.3790116012096405,
+      "electron_flux_pred": 449.86395263671875
     },
     {
       "time": "2026-12-17T17:00:00+00:00",
-      "electron_flux_pred_norm": 0.39669349789619446,
-      "electron_flux_pred": 598.211181640625
+      "electron_flux_pred_norm": 0.37878507375717163,
+      "electron_flux_pred": 448.224365234375
     },
     {
       "time": "2026-12-17T18:00:00+00:00",
-      "electron_flux_pred_norm": 0.3903185725212097,
-      "electron_flux_pred": 539.7963256835938
+      "electron_flux_pred_norm": 0.36414238810539246,
+      "electron_flux_pred": 353.99462890625
     },
     {
       "time": "2026-12-17T19:00:00+00:00",
-      "electron_flux_pred_norm": 0.3930493891239166,
-      "electron_flux_pred": 564.08642578125
+      "electron_flux_pred_norm": 0.351715624332428,
+      "electron_flux_pred": 289.74066162109375
     },
     {
       "time": "2026-12-17T20:00:00+00:00",
-      "electron_flux_pred_norm": 0.38094329833984375,
-      "electron_flux_pred": 464.0909423828125
+      "electron_flux_pred_norm": 0.34858983755111694,
+      "electron_flux_pred": 275.5045471191406
     },
     {
       "time": "2026-12-17T21:00:00+00:00",
-      "electron_flux_pred_norm": 0.3692816197872162,
-      "electron_flux_pred": 384.56646728515625
+      "electron_flux_pred_norm": 0.339098185300827,
+      "electron_flux_pred": 236.42166137695312
     },
     {
       "time": "2026-12-17T22:00:00+00:00",
-      "electron_flux_pred_norm": 0.36328867077827454,
-      "electron_flux_pred": 349.156982421875
+      "electron_flux_pred_norm": 0.33618900179862976,
+      "electron_flux_pred": 225.5916290283203
     },
     {
       "time": "2026-12-17T23:00:00+00:00",
-      "electron_flux_pred_norm": 0.3647623360157013,
-      "electron_flux_pred": 357.5496826171875
+      "electron_flux_pred_norm": 0.31718340516090393,
+      "electron_flux_pred": 166.06715393066406
     },
     {
       "time": "2026-12-18T00:00:00+00:00",
-      "electron_flux_pred_norm": 0.345026433467865,
-      "electron_flux_pred": 260.1267395019531
+      "electron_flux_pred_norm": 0.31146174669265747,
+      "electron_flux_pred": 151.4370880126953
     },
     {
       "time": "2026-12-18T01:00:00+00:00",
-      "electron_flux_pred_norm": 0.3404359221458435,
-      "electron_flux_pred": 241.57467651367188
+      "electron_flux_pred_norm": 0.3057434558868408,
+      "electron_flux_pred": 138.10333251953125
     },
     {
       "time": "2026-12-18T02:00:00+00:00",
-      "electron_flux_pred_norm": 0.33955711126327515,
-      "electron_flux_pred": 238.17694091796875
+      "electron_flux_pred_norm": 0.3058571219444275,
+      "electron_flux_pred": 138.3565673828125
     },
     {
       "time": "2026-12-18T03:00:00+00:00",
-      "electron_flux_pred_norm": 0.33616137504577637,
-      "electron_flux_pred": 225.4912109375
+      "electron_flux_pred_norm": 0.3053973913192749,
+      "electron_flux_pred": 137.33511352539062
     },
     {
       "time": "2026-12-18T04:00:00+00:00",
-      "electron_flux_pred_norm": 0.34220364689826965,
-      "electron_flux_pred": 248.55674743652344
+      "electron_flux_pred_norm": 0.3034602701663971,
+      "electron_flux_pred": 133.1134033203125
     },
     {
       "time": "2026-12-18T05:00:00+00:00",
-      "electron_flux_pred_norm": 0.34325939416885376,
-      "electron_flux_pred": 252.8225555419922
+      "electron_flux_pred_norm": 0.30581188201904297,
+      "electron_flux_pred": 138.2557373046875
     },
     {
       "time": "2026-12-18T06:00:00+00:00",
-      "electron_flux_pred_norm": 0.3419705331325531,
-      "electron_flux_pred": 247.62461853027344
+      "electron_flux_pred_norm": 0.315817654132843,
+      "electron_flux_pred": 162.4514617919922
     },
     {
       "time": "2026-12-18T07:00:00+00:00",
-      "electron_flux_pred_norm": 0.3550769090652466,
-      "electron_flux_pred": 305.8711242675781
+      "electron_flux_pred_norm": 0.3123512268066406,
+      "electron_flux_pred": 153.6238250732422
     },
     {
       "time": "2026-12-18T08:00:00+00:00",
-      "electron_flux_pred_norm": 0.3564467430114746,
-      "electron_flux_pred": 312.69952392578125
+      "electron_flux_pred_norm": 0.3224811255931854,
+      "electron_flux_pred": 180.87054443359375
     },
     {
       "time": "2026-12-18T09:00:00+00:00",
-      "electron_flux_pred_norm": 0.36480027437210083,
-      "electron_flux_pred": 357.7684020996094
+      "electron_flux_pred_norm": 0.3326167166233063,
+      "electron_flux_pred": 212.96926879882812
     },
     {
       "time": "2026-12-18T10:00:00+00:00",
-      "electron_flux_pred_norm": 0.372700959444046,
-      "electron_flux_pred": 406.3560791015625
+      "electron_flux_pred_norm": 0.33766865730285645,
+      "electron_flux_pred": 231.0364990234375
     },
     {
       "time": "2026-12-18T11:00:00+00:00",
-      "electron_flux_pred_norm": 0.386520117521286,
-      "electron_flux_pred": 507.73931884765625
+      "electron_flux_pred_norm": 0.345244824886322,
+      "electron_flux_pred": 261.04400634765625
     },
     {
       "time": "2026-12-18T12:00:00+00:00",
-      "electron_flux_pred_norm": 0.38931402564048767,
-      "electron_flux_pred": 531.1268920898438
+      "electron_flux_pred_norm": 0.35429179668426514,
+      "electron_flux_pred": 302.0246887207031
     },
     {
       "time": "2026-12-18T13:00:00+00:00",
-      "electron_flux_pred_norm": 0.3986746668815613,
-      "electron_flux_pred": 617.6217651367188
+      "electron_flux_pred_norm": 0.3530067801475525,
+      "electron_flux_pred": 295.8335266113281
     },
     {
       "time": "2026-12-18T14:00:00+00:00",
-      "electron_flux_pred_norm": 0.40572112798690796,
-      "electron_flux_pred": 691.9071655273438
+      "electron_flux_pred_norm": 0.3563157320022583,
+      "electron_flux_pred": 312.03997802734375
     },
     {
       "time": "2026-12-18T15:00:00+00:00",
-      "electron_flux_pred_norm": 0.40595945715904236,
-      "electron_flux_pred": 694.5704345703125
+      "electron_flux_pred_norm": 0.36089617013931274,
+      "electron_flux_pred": 335.9489440917969
     },
     {
       "time": "2026-12-18T16:00:00+00:00",
-      "electron_flux_pred_norm": 0.40705031156539917,
-      "electron_flux_pred": 706.8904418945312
+      "electron_flux_pred_norm": 0.3562588691711426,
+      "electron_flux_pred": 311.7540283203125
     },
     {
       "time": "2026-12-18T17:00:00+00:00",
-      "electron_flux_pred_norm": 0.40442341566085815,
-      "electron_flux_pred": 677.5850830078125
+      "electron_flux_pred_norm": 0.3476054072380066,
+      "electron_flux_pred": 271.1675720214844
     },
     {
       "time": "2026-12-18T18:00:00+00:00",
-      "electron_flux_pred_norm": 0.3930584788322449,
-      "electron_flux_pred": 564.1690673828125
+      "electron_flux_pred_norm": 0.3493976891040802,
+      "electron_flux_pred": 279.11541748046875
     },
     {
       "time": "2026-12-18T19:00:00+00:00",
-      "electron_flux_pred_norm": 0.3879285156726837,
-      "electron_flux_pred": 519.397216796875
+      "electron_flux_pred_norm": 0.3290313482284546,
+      "electron_flux_pred": 201.01075744628906
     },
     {
       "time": "2026-12-18T20:00:00+00:00",
-      "electron_flux_pred_norm": 0.378164142370224,
-      "electron_flux_pred": 443.7609558105469
+      "electron_flux_pred_norm": 0.3314143121242523,
+      "electron_flux_pred": 208.8816375732422
     },
     {
       "time": "2026-12-18T21:00:00+00:00",
-      "electron_flux_pred_norm": 0.36524057388305664,
-      "electron_flux_pred": 360.3163757324219
+      "electron_flux_pred_norm": 0.32196375727653503,
+      "electron_flux_pred": 179.36854553222656
     },
     {
       "time": "2026-12-18T22:00:00+00:00",
-      "electron_flux_pred_norm": 0.36592185497283936,
-      "electron_flux_pred": 364.2947082519531
+      "electron_flux_pred_norm": 0.3132251799106598,
+      "electron_flux_pred": 155.80311584472656
     },
     {
       "time": "2026-12-18T23:00:00+00:00",
-      "electron_flux_pred_norm": 0.34536978602409363,
-      "electron_flux_pred": 261.5703125
+      "electron_flux_pred_norm": 0.3062393367290497,
+      "electron_flux_pred": 139.21156311035156
     },
     {
       "time": "2026-12-19T00:00:00+00:00",
-      "electron_flux_pred_norm": 0.3427124619483948,
-      "electron_flux_pred": 250.6035919189453
+      "electron_flux_pred_norm": 0.3049343526363373,
+      "electron_flux_pred": 136.31402587890625
     },
     {
       "time": "2026-12-19T01:00:00+00:00",
-      "electron_flux_pred_norm": 0.3370118737220764,
-      "electron_flux_pred": 228.60365295410156
+      "electron_flux_pred_norm": 0.28913137316703796,
+      "electron_flux_pred": 105.66218566894531
     },
     {
       "time": "2026-12-19T02:00:00+00:00",
-      "electron_flux_pred_norm": 0.33022040128707886,
-      "electron_flux_pred": 204.90037536621094
+      "electron_flux_pred_norm": 0.2884204089641571,
+      "electron_flux_pred": 104.45826721191406
     },
     {
       "time": "2026-12-19T03:00:00+00:00",
-      "electron_flux_pred_norm": 0.3224058151245117,
-      "electron_flux_pred": 180.65113830566406
+      "electron_flux_pred_norm": 0.2866116464138031,
+      "electron_flux_pred": 101.4569091796875
     },
     {
       "time": "2026-12-19T04:00:00+00:00",
-      "electron_flux_pred_norm": 0.3294304311275482,
-      "electron_flux_pred": 202.3080291748047
+      "electron_flux_pred_norm": 0.2873760461807251,
+      "electron_flux_pred": 102.71466064453125
     },
     {
       "time": "2026-12-19T05:00:00+00:00",
-      "electron_flux_pred_norm": 0.3333769142627716,
-      "electron_flux_pred": 215.59487915039062
+      "electron_flux_pred_norm": 0.2962093949317932,
+      "electron_flux_pred": 118.43111419677734
     },
     {
       "time": "2026-12-19T06:00:00+00:00",
-      "electron_flux_pred_norm": 0.32585132122039795,
-      "electron_flux_pred": 190.96734619140625
+      "electron_flux_pred_norm": 0.2913925051689148,
+      "electron_flux_pred": 109.5840835571289
     },
     {
       "time": "2026-12-19T07:00:00+00:00",
-      "electron_flux_pred_norm": 0.33891651034355164,
-      "electron_flux_pred": 235.73037719726562
+      "electron_flux_pred_norm": 0.2924768924713135,
+      "electron_flux_pred": 111.51627349853516
     },
     {
       "time": "2026-12-19T08:00:00+00:00",
-      "electron_flux_pred_norm": 0.3478708565235138,
-      "electron_flux_pred": 272.3303527832031
+      "electron_flux_pred_norm": 0.3029354214668274,
+      "electron_flux_pred": 131.99212646484375
     },
     {
       "time": "2026-12-19T09:00:00+00:00",
-      "electron_flux_pred_norm": 0.3463684022426605,
-      "electron_flux_pred": 265.81463623046875
+      "electron_flux_pred_norm": 0.3092784285545349,
+      "electron_flux_pred": 146.2005157470703
     },
     {
       "time": "2026-12-19T10:00:00+00:00",
-      "electron_flux_pred_norm": 0.36685100197792053,
-      "electron_flux_pred": 369.79150390625
+      "electron_flux_pred_norm": 0.30982404947280884,
+      "electron_flux_pred": 147.49197387695312
     },
     {
       "time": "2026-12-19T11:00:00+00:00",
-      "electron_flux_pred_norm": 0.37262412905693054,
-      "electron_flux_pred": 405.8531188964844
+      "electron_flux_pred_norm": 0.3206736147403717,
+      "electron_flux_pred": 175.6771240234375
     },
     {
       "time": "2026-12-19T12:00:00+00:00",
-      "electron_flux_pred_norm": 0.3688705265522003,
-      "electron_flux_pred": 382.0267028808594
+      "electron_flux_pred_norm": 0.326687216758728,
+      "electron_flux_pred": 193.55767822265625
     },
     {
       "time": "2026-12-19T13:00:00+00:00",
-      "electron_flux_pred_norm": 0.3841964602470398,
-      "electron_flux_pred": 489.07464599609375
+      "electron_flux_pred_norm": 0.32642337679862976,
+      "electron_flux_pred": 192.73634338378906
     },
     {
       "time": "2026-12-19T14:00:00+00:00",
-      "electron_flux_pred_norm": 0.3780653476715088,
-      "electron_flux_pred": 443.0547790527344
+      "electron_flux_pred_norm": 0.337130069732666,
+      "electron_flux_pred": 229.03955078125
     },
     {
       "time": "2026-12-19T15:00:00+00:00",
-      "electron_flux_pred_norm": 0.3806723952293396,
-      "electron_flux_pred": 462.0688781738281
+      "electron_flux_pred_norm": 0.34004494547843933,
+      "electron_flux_pred": 240.05711364746094
     },
     {
       "time": "2026-12-19T16:00:00+00:00",
-      "electron_flux_pred_norm": 0.38206422328948975,
-      "electron_flux_pred": 472.55181884765625
+      "electron_flux_pred_norm": 0.33399367332458496,
+      "electron_flux_pred": 217.748779296875
     },
     {
       "time": "2026-12-19T17:00:00+00:00",
-      "electron_flux_pred_norm": 0.390455424785614,
-      "electron_flux_pred": 540.9883422851562
+      "electron_flux_pred_norm": 0.3350641429424286,
+      "electron_flux_pred": 221.5383758544922
     },
     {
       "time": "2026-12-19T18:00:00+00:00",
-      "electron_flux_pred_norm": 0.38365602493286133,
-      "electron_flux_pred": 484.8330078125
+      "electron_flux_pred_norm": 0.33404266834259033,
+      "electron_flux_pred": 217.92086791992188
     },
     {
       "time": "2026-12-19T19:00:00+00:00",
-      "electron_flux_pred_norm": 0.3761953115463257,
-      "electron_flux_pred": 429.8996276855469
+      "electron_flux_pred_norm": 0.32030558586120605,
+      "electron_flux_pred": 174.6381378173828
     },
     {
       "time": "2026-12-19T20:00:00+00:00",
-      "electron_flux_pred_norm": 0.35855400562286377,
-      "electron_flux_pred": 323.5028991699219
+      "electron_flux_pred_norm": 0.3179660141468048,
+      "electron_flux_pred": 168.17527770996094
     },
     {
       "time": "2026-12-19T21:00:00+00:00",
-      "electron_flux_pred_norm": 0.3585565686225891,
-      "electron_flux_pred": 323.5162048339844
+      "electron_flux_pred_norm": 0.29964596033096313,
+      "electron_flux_pred": 125.17620086669922
     },
     {
       "time": "2026-12-19T22:00:00+00:00",
-      "electron_flux_pred_norm": 0.3511759638786316,
-      "electron_flux_pred": 287.23126220703125
+      "electron_flux_pred_norm": 0.2933131456375122,
+      "electron_flux_pred": 113.02958679199219
     },
     {
       "time": "2026-12-19T23:00:00+00:00",
-      "electron_flux_pred_norm": 0.33395519852638245,
-      "electron_flux_pred": 217.61373901367188
+      "electron_flux_pred_norm": 0.2879762053489685,
+      "electron_flux_pred": 103.71304321289062
+    },
+    {
+      "time": "2026-12-20T00:00:00+00:00",
+      "electron_flux_pred_norm": 0.286899596452713,
+      "electron_flux_pred": 101.92887115478516
+    },
+    {
+      "time": "2026-12-20T01:00:00+00:00",
+      "electron_flux_pred_norm": 0.28082796931266785,
+      "electron_flux_pred": 92.42633819580078
+    },
+    {
+      "time": "2026-12-20T02:00:00+00:00",
+      "electron_flux_pred_norm": 0.2769116759300232,
+      "electron_flux_pred": 86.77241516113281
+    },
+    {
+      "time": "2026-12-20T03:00:00+00:00",
+      "electron_flux_pred_norm": 0.27615463733673096,
+      "electron_flux_pred": 85.72006225585938
+    },
+    {
+      "time": "2026-12-20T04:00:00+00:00",
+      "electron_flux_pred_norm": 0.2817622423171997,
+      "electron_flux_pred": 93.82869720458984
+    },
+    {
+      "time": "2026-12-20T05:00:00+00:00",
+      "electron_flux_pred_norm": 0.2892581820487976,
+      "electron_flux_pred": 105.87836456298828
+    },
+    {
+      "time": "2026-12-20T06:00:00+00:00",
+      "electron_flux_pred_norm": 0.28726834058761597,
+      "electron_flux_pred": 102.53646087646484
     }
   ],
   "previous_forecast": {
-    "forecast_base_time_utc": "2026-12-16T06:00:00+00:00",
+    "forecast_base_time_utc": "2026-12-16T17:00:00+00:00",
     "forecast": [
       {
-        "time": "2026-12-16T07:00:00+00:00",
-        "electron_flux_pred": 226.093017578125
-      },
-      {
-        "time": "2026-12-16T08:00:00+00:00",
-        "electron_flux_pred": 281.31060791015625
-      },
-      {
-        "time": "2026-12-16T09:00:00+00:00",
-        "electron_flux_pred": 426.0843811035156
-      },
-      {
-        "time": "2026-12-16T10:00:00+00:00",
-        "electron_flux_pred": 467.5634765625
-      },
-      {
-        "time": "2026-12-16T11:00:00+00:00",
-        "electron_flux_pred": 742.0221557617188
-      },
-      {
-        "time": "2026-12-16T12:00:00+00:00",
-        "electron_flux_pred": 895.8223266601562
-      },
-      {
-        "time": "2026-12-16T13:00:00+00:00",
-        "electron_flux_pred": 1086.7352294921875
-      },
-      {
-        "time": "2026-12-16T14:00:00+00:00",
-        "electron_flux_pred": 1217.254150390625
-      },
-      {
-        "time": "2026-12-16T15:00:00+00:00",
-        "electron_flux_pred": 1274.692138671875
-      },
-      {
-        "time": "2026-12-16T16:00:00+00:00",
-        "electron_flux_pred": 1425.959228515625
-      },
-      {
-        "time": "2026-12-16T17:00:00+00:00",
-        "electron_flux_pred": 1318.8905029296875
-      },
-      {
         "time": "2026-12-16T18:00:00+00:00",
-        "electron_flux_pred": 1189.8856201171875
+        "electron_flux_pred": 556.1885986328125
       },
       {
         "time": "2026-12-16T19:00:00+00:00",
-        "electron_flux_pred": 917.0526123046875
+        "electron_flux_pred": 486.7259216308594
       },
       {
         "time": "2026-12-16T20:00:00+00:00",
-        "electron_flux_pred": 892.0014038085938
+        "electron_flux_pred": 525.4261474609375
       },
       {
         "time": "2026-12-16T21:00:00+00:00",
-        "electron_flux_pred": 774.5633544921875
+        "electron_flux_pred": 446.8485107421875
       },
       {
         "time": "2026-12-16T22:00:00+00:00",
-        "electron_flux_pred": 661.7601928710938
+        "electron_flux_pred": 464.6227111816406
       },
       {
         "time": "2026-12-16T23:00:00+00:00",
-        "electron_flux_pred": 499.2874755859375
+        "electron_flux_pred": 406.5323486328125
       },
       {
         "time": "2026-12-17T00:00:00+00:00",
-        "electron_flux_pred": 380.5656433105469
+        "electron_flux_pred": 390.4533996582031
       },
       {
         "time": "2026-12-17T01:00:00+00:00",
-        "electron_flux_pred": 399.6280517578125
+        "electron_flux_pred": 405.3140563964844
       },
       {
         "time": "2026-12-17T02:00:00+00:00",
-        "electron_flux_pred": 392.7752685546875
+        "electron_flux_pred": 373.8046569824219
       },
       {
         "time": "2026-12-17T03:00:00+00:00",
-        "electron_flux_pred": 378.3732604980469
+        "electron_flux_pred": 383.1647033691406
       },
       {
         "time": "2026-12-17T04:00:00+00:00",
-        "electron_flux_pred": 378.8263854980469
+        "electron_flux_pred": 398.8396911621094
       },
       {
         "time": "2026-12-17T05:00:00+00:00",
-        "electron_flux_pred": 407.6936340332031
+        "electron_flux_pred": 368.3232116699219
       },
       {
         "time": "2026-12-17T06:00:00+00:00",
-        "electron_flux_pred": 485.38720703125
+        "electron_flux_pred": 355.817138671875
       },
       {
         "time": "2026-12-17T07:00:00+00:00",
-        "electron_flux_pred": 499.84832763671875
+        "electron_flux_pred": 439.13897705078125
       },
       {
         "time": "2026-12-17T08:00:00+00:00",
-        "electron_flux_pred": 550.8958740234375
+        "electron_flux_pred": 498.9687805175781
       },
       {
         "time": "2026-12-17T09:00:00+00:00",
-        "electron_flux_pred": 775.5313110351562
+        "electron_flux_pred": 608.1295166015625
       },
       {
         "time": "2026-12-17T10:00:00+00:00",
-        "electron_flux_pred": 891.7213745117188
+        "electron_flux_pred": 641.84375
       },
       {
         "time": "2026-12-17T11:00:00+00:00",
-        "electron_flux_pred": 987.3037719726562
+        "electron_flux_pred": 709.1475830078125
       },
       {
         "time": "2026-12-17T12:00:00+00:00",
-        "electron_flux_pred": 1054.5924072265625
+        "electron_flux_pred": 831.6246337890625
       },
       {
         "time": "2026-12-17T13:00:00+00:00",
-        "electron_flux_pred": 1145.7205810546875
+        "electron_flux_pred": 1057.0291748046875
       },
       {
         "time": "2026-12-17T14:00:00+00:00",
-        "electron_flux_pred": 1275.6973876953125
+        "electron_flux_pred": 1123.2022705078125
       },
       {
         "time": "2026-12-17T15:00:00+00:00",
-        "electron_flux_pred": 1239.6787109375
+        "electron_flux_pred": 1048.8856201171875
       },
       {
         "time": "2026-12-17T16:00:00+00:00",
-        "electron_flux_pred": 1142.98779296875
+        "electron_flux_pred": 988.9898071289062
       },
       {
         "time": "2026-12-17T17:00:00+00:00",
-        "electron_flux_pred": 1031.17333984375
+        "electron_flux_pred": 1154.56201171875
       },
       {
         "time": "2026-12-17T18:00:00+00:00",
-        "electron_flux_pred": 1069.304443359375
+        "electron_flux_pred": 935.7332763671875
       },
       {
         "time": "2026-12-17T19:00:00+00:00",
-        "electron_flux_pred": 727.4314575195312
+        "electron_flux_pred": 835.2529296875
       },
       {
         "time": "2026-12-17T20:00:00+00:00",
-        "electron_flux_pred": 712.3263549804688
+        "electron_flux_pred": 748.34130859375
       },
       {
         "time": "2026-12-17T21:00:00+00:00",
-        "electron_flux_pred": 592.246337890625
+        "electron_flux_pred": 606.8632202148438
       },
       {
         "time": "2026-12-17T22:00:00+00:00",
-        "electron_flux_pred": 475.6271057128906
+        "electron_flux_pred": 538.7589721679688
       },
       {
         "time": "2026-12-17T23:00:00+00:00",
-        "electron_flux_pred": 405.36212158203125
+        "electron_flux_pred": 504.1748352050781
       },
       {
         "time": "2026-12-18T00:00:00+00:00",
-        "electron_flux_pred": 388.65997314453125
+        "electron_flux_pred": 425.92535400390625
       },
       {
         "time": "2026-12-18T01:00:00+00:00",
-        "electron_flux_pred": 316.4524841308594
+        "electron_flux_pred": 430.2070007324219
       },
       {
         "time": "2026-12-18T02:00:00+00:00",
-        "electron_flux_pred": 312.7134094238281
+        "electron_flux_pred": 399.7535400390625
       },
       {
         "time": "2026-12-18T03:00:00+00:00",
-        "electron_flux_pred": 290.6085205078125
+        "electron_flux_pred": 388.78460693359375
       },
       {
         "time": "2026-12-18T04:00:00+00:00",
-        "electron_flux_pred": 290.06341552734375
+        "electron_flux_pred": 393.9422302246094
       },
       {
         "time": "2026-12-18T05:00:00+00:00",
-        "electron_flux_pred": 311.953125
+        "electron_flux_pred": 416.16796875
       },
       {
         "time": "2026-12-18T06:00:00+00:00",
-        "electron_flux_pred": 321.1381530761719
+        "electron_flux_pred": 401.33038330078125
       },
       {
         "time": "2026-12-18T07:00:00+00:00",
-        "electron_flux_pred": 315.7982177734375
+        "electron_flux_pred": 501.9935607910156
       },
       {
         "time": "2026-12-18T08:00:00+00:00",
-        "electron_flux_pred": 390.3843688964844
+        "electron_flux_pred": 557.9182739257812
       },
       {
         "time": "2026-12-18T09:00:00+00:00",
-        "electron_flux_pred": 451.3209228515625
+        "electron_flux_pred": 611.3640747070312
       },
       {
         "time": "2026-12-18T10:00:00+00:00",
-        "electron_flux_pred": 490.6656494140625
+        "electron_flux_pred": 731.1829833984375
       },
       {
         "time": "2026-12-18T11:00:00+00:00",
-        "electron_flux_pred": 598.062744140625
+        "electron_flux_pred": 905.5675659179688
       },
       {
         "time": "2026-12-18T12:00:00+00:00",
-        "electron_flux_pred": 682.2171630859375
+        "electron_flux_pred": 812.5714721679688
       },
       {
         "time": "2026-12-18T13:00:00+00:00",
-        "electron_flux_pred": 666.1436157226562
+        "electron_flux_pred": 1011.9174194335938
       },
       {
         "time": "2026-12-18T14:00:00+00:00",
-        "electron_flux_pred": 834.1563720703125
+        "electron_flux_pred": 1029.802001953125
       },
       {
         "time": "2026-12-18T15:00:00+00:00",
-        "electron_flux_pred": 884.0094604492188
+        "electron_flux_pred": 1112.751953125
       },
       {
         "time": "2026-12-18T16:00:00+00:00",
-        "electron_flux_pred": 797.343017578125
+        "electron_flux_pred": 1020.4005737304688
       },
       {
         "time": "2026-12-18T17:00:00+00:00",
-        "electron_flux_pred": 810.1141357421875
+        "electron_flux_pred": 868.9306640625
       },
       {
         "time": "2026-12-18T18:00:00+00:00",
-        "electron_flux_pred": 833.3316040039062
+        "electron_flux_pred": 746.7277221679688
       },
       {
         "time": "2026-12-18T19:00:00+00:00",
-        "electron_flux_pred": 640.4794311523438
+        "electron_flux_pred": 688.7764282226562
       },
       {
         "time": "2026-12-18T20:00:00+00:00",
-        "electron_flux_pred": 588.6538696289062
+        "electron_flux_pred": 500.35321044921875
       },
       {
         "time": "2026-12-18T21:00:00+00:00",
-        "electron_flux_pred": 400.3863220214844
+        "electron_flux_pred": 441.88714599609375
       },
       {
         "time": "2026-12-18T22:00:00+00:00",
-        "electron_flux_pred": 348.7952880859375
+        "electron_flux_pred": 398.4818420410156
       },
       {
         "time": "2026-12-18T23:00:00+00:00",
-        "electron_flux_pred": 299.8214111328125
+        "electron_flux_pred": 362.1640625
       },
       {
         "time": "2026-12-19T00:00:00+00:00",
-        "electron_flux_pred": 269.9921569824219
+        "electron_flux_pred": 286.3318176269531
       },
       {
         "time": "2026-12-19T01:00:00+00:00",
-        "electron_flux_pred": 246.6787872314453
+        "electron_flux_pred": 310.1914367675781
       },
       {
         "time": "2026-12-19T02:00:00+00:00",
-        "electron_flux_pred": 198.5289764404297
+        "electron_flux_pred": 272.78204345703125
       },
       {
         "time": "2026-12-19T03:00:00+00:00",
-        "electron_flux_pred": 196.59249877929688
+        "electron_flux_pred": 238.509033203125
       },
       {
         "time": "2026-12-19T04:00:00+00:00",
-        "electron_flux_pred": 207.58348083496094
+        "electron_flux_pred": 250.7545623779297
       },
       {
         "time": "2026-12-19T05:00:00+00:00",
-        "electron_flux_pred": 231.12745666503906
+        "electron_flux_pred": 297.1398620605469
       },
       {
         "time": "2026-12-19T06:00:00+00:00",
-        "electron_flux_pred": 238.11314392089844
+        "electron_flux_pred": 263.3955993652344
+      },
+      {
+        "time": "2026-12-19T07:00:00+00:00",
+        "electron_flux_pred": 291.4753112792969
+      },
+      {
+        "time": "2026-12-19T08:00:00+00:00",
+        "electron_flux_pred": 301.45086669921875
+      },
+      {
+        "time": "2026-12-19T09:00:00+00:00",
+        "electron_flux_pred": 326.0093688964844
+      },
+      {
+        "time": "2026-12-19T10:00:00+00:00",
+        "electron_flux_pred": 382.8728332519531
+      },
+      {
+        "time": "2026-12-19T11:00:00+00:00",
+        "electron_flux_pred": 495.7028503417969
+      },
+      {
+        "time": "2026-12-19T12:00:00+00:00",
+        "electron_flux_pred": 536.2593383789062
+      },
+      {
+        "time": "2026-12-19T13:00:00+00:00",
+        "electron_flux_pred": 555.7982177734375
+      },
+      {
+        "time": "2026-12-19T14:00:00+00:00",
+        "electron_flux_pred": 537.9364624023438
+      },
+      {
+        "time": "2026-12-19T15:00:00+00:00",
+        "electron_flux_pred": 661.0097045898438
+      },
+      {
+        "time": "2026-12-19T16:00:00+00:00",
+        "electron_flux_pred": 706.981689453125
+      },
+      {
+        "time": "2026-12-19T17:00:00+00:00",
+        "electron_flux_pred": 591.0131225585938
       }
     ]
   }
